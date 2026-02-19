@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Payment Form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+</head>
+
+<body>
+
+<header>
+    <img src="images/S1.jpg" alt="Stewie Griffin" class="header-img">
+    <h1>The World of Stewie Griffin</h1>
+    <p class="subtitle">Evil Genius. Time Traveler. Baby.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="page.html">Home</a></li>
+        <li><a href="typography.html">Typography</a></li>
+        <li><a href="form.html">Form</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="column3.html">Three Columns</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Secure Payment</h2>
+
+    <form class="payment-form">
+        <label>Name on Card</label>
+        <input type="text" required>
+
+        <label>Amount</label>
+        <input type="number" required>
+
+        <label>Card Type</label>
+        <select>
+            <option>Visa</option>
+            <option>MasterCard</option>
+            <option>American Express</option>
+        </select>
+
+        <label>Card Number</label>
+        <input type="text" required>
+
+        <label>Valid Until</label>
+        <input type="month" required>
+
+        <button type="submit">Submit Payment</button>
+    </form>
+</main>
+
+<footer class="site-footer">
+    <!-- Same footer as other pages -->
+</footer>
+
+</body>
+</html>
