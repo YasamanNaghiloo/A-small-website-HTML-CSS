@@ -227,3 +227,32 @@ main {
         flex-direction: column;
     }
 }
+
+/* Typography page font options */
+.font-one {
+    font-family: 'Georgia', serif; /* Classical, elegant */
+}
+
+.font-two {
+    font-family: 'Arial', sans-serif; /* Modern, clean */
+}
+
+.font-three {
+    font-family: 'Courier New', monospace; /* Monospaced, typewriter */
+}
+
+/* Typography container styling */
+.typography-container section {
+    margin-bottom: 3rem;
+    padding: 1rem;
+    border: 2px dashed #d4af37; /* subtle gold border for clarity */
+    border-radius: 8px;
+    background: #fdf6e3;
+}
+
+.typography-container section h1 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    text-align: center;
+    color: #5c3a21;
+}
