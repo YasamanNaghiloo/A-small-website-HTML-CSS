@@ -1,5 +1,5 @@
 /* 
-  Course: 1DV528 Web Programming
+  Style for website with a clean, modern design inspired by nature and sustainability themes.
 */
 
 body {
@@ -113,7 +113,6 @@ main {
     text-decoration: none;
 }
 
-/* Hover states grouped together, nav first (stylelint requirement) */
 nav a:hover {
     background: #6D9A8F;
     color: #ffffff;
