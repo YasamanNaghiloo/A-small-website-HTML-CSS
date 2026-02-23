@@ -52,6 +52,31 @@ nav a {
     font-weight: bold;
 }
 
+/* Footer moved ABOVE nav hover to satisfy no-descending-specificity */
+.site-footer {
+    display: flex;
+    justify-content: space-around;
+    background: #1C2430;
+    color: #ffffff;
+    padding: 2rem;
+    border-top: 4px solid #1A5B5E;
+}
+
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.site-footer a {
+    color: #6D9A8F;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+}
+
+/* Now hover states after base link rules */
 nav a:hover {
     background: #6D9A8F;
     color: #ffffff;
@@ -98,29 +123,6 @@ main {
     width: 80px;
     border-radius: 10px;
     border: 2px solid #6D9A8F;
-}
-
-.site-footer {
-    display: flex;
-    justify-content: space-around;
-    background: #1C2430;
-    color: #ffffff;
-    padding: 2rem;
-    border-top: 4px solid #1A5B5E;
-}
-
-.site-footer ul {
-    list-style: none;
-    padding: 0;
-}
-
-.site-footer a {
-    color: #6D9A8F;
-    text-decoration: none;
-}
-
-.site-footer a:hover {
-    color: #ffffff;
 }
 
 /* Form */
