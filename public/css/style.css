@@ -4,33 +4,33 @@
 
 body {
     margin: 0;
-    font-family: 'Georgia', serif; /* Elegant, classical font */
+    font-family: 'Georgia', serif;
     line-height: 1.8;
-    background: #fdf6e3; /* Warm parchment-like background */
-    color: #3b2f2f; /* Dark brown text */
+    background: #B7BEB2;
+    color: #1e1e1e;
 }
 
 header {
-    background: #5c3a21; /* Deep brown header */
-    color: #fbe8a6; /* Golden text */
+    background: #1C2430;
+    color: #ffffff;
     text-align: center;
     padding: 2rem;
-    border-bottom: 4px solid #d4af37; /* Gold accent line */
+    border-bottom: 4px solid #165A47;
 }
 
 .header-img {
     width: 150px;
     border-radius: 50%;
-    border: 3px solid #d4af37; /* Gold frame for portrait */
+    border: 3px solid #6D9A8F;
 }
 
 .subtitle {
     font-style: italic;
-    color: #f5e1a4;
+    color: #e2f0ec;
 }
 
 nav {
-    background: #7f4b25; /* Medium brown navbar */
+    background: #165A47;
 }
 
 nav ul {
@@ -46,15 +46,15 @@ nav li {
 }
 
 nav a {
-    color: #fbe8a6;
+    color: #ffffff;
     text-decoration: none;
     padding: 10px;
     font-weight: bold;
 }
 
 nav a:hover {
-    background: #d4af37; /* Gold hover effect */
-    color: #3b2f2f; /* Dark text on hover */
+    background: #6D9A8F;
+    color: #ffffff;
     border-radius: 5px;
 }
 
@@ -62,16 +62,16 @@ main {
     padding: 2rem;
     max-width: 1400px;
     margin: auto;
-    background: #fdf3e6; /* Slightly lighter parchment */
+    background: #E6ECE8;
     border-radius: 10px;
-    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
 }
 
 .float-left {
     float: left;
     width: 300px;
     margin: 0 20px 20px 0;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
     padding: 5px;
 }
 
@@ -79,34 +79,34 @@ main {
     float: right;
     width: 250px;
     margin: 0 0 20px 20px;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
     padding: 5px;
 }
 
 .byline {
     clear: both;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
     padding: 1rem;
     margin-top: 2rem;
     display: flex;
     gap: 1rem;
     align-items: center;
-    background: #f7e8c1;
+    background: #D7E2DD;
 }
 
 .byline img {
     width: 80px;
     border-radius: 10px;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
 }
 
 .site-footer {
     display: flex;
     justify-content: space-around;
-    background: #5c3a21;
-    color: #fbe8a6;
+    background: #1C2430;
+    color: #ffffff;
     padding: 2rem;
-    border-top: 4px solid #d4af37;
+    border-top: 4px solid #1A5B5E;
 }
 
 .site-footer ul {
@@ -115,32 +115,12 @@ main {
 }
 
 .site-footer a {
-    color: #f5e1a4;
+    color: #6D9A8F;
     text-decoration: none;
 }
 
 .site-footer a:hover {
-    color: #d4af37;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    nav ul {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .site-footer {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .float-left,
-    .float-right {
-        float: none;
-        display: block;
-        margin: 20px auto;
-    }
+    color: #ffffff;
 }
 
 /* Form */
@@ -149,9 +129,9 @@ main {
     margin: auto;
     display: flex;
     flex-direction: column;
-    background: #f7e8c1;
+    background: #D7E2DD;
     padding: 1rem;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
     border-radius: 8px;
 }
 
@@ -159,14 +139,14 @@ main {
 .payment-form select {
     padding: 10px;
     margin-bottom: 15px;
-    border: 1px solid #d4af37;
+    border: 1px solid #6D9A8F;
     border-radius: 5px;
 }
 
 .payment-form button {
     padding: 10px;
-    background: #d4af37;
-    color: #3b2f2f;
+    background: #165A47;
+    color: #ffffff;
     border: none;
     cursor: pointer;
     font-weight: bold;
@@ -174,7 +154,7 @@ main {
 }
 
 .payment-form button:hover {
-    background: #fbe8a6;
+    background: #1A5B5E;
 }
 
 /* Two column layout */
@@ -185,17 +165,17 @@ main {
 
 .main-content {
     flex: 5;
-    border: 3px solid #d4af37;   /* gold frame */
-    background-color: #f4e2c6;
-    padding: 2rem;               /* space inside */
-    border-radius: 10px;         /* rounded corners */
+    border: 3px solid #6D9A8F;
+    background-color: #D7E2DD;
+    padding: 2rem;
+    border-radius: 10px;
 }
 
 .sidebar {
     flex: 1;
-    background: #f4e2c6;
+    background: #D7E2DD;
     padding: 1rem;
-    border: 3px solid #d4af37;
+    border: 3px solid #6D9A8F;
     border-radius: 8px;
 }
 
@@ -208,17 +188,17 @@ main {
 .left,
 .right {
     flex: 1;
-    background: #f4e2c6;
+    background: #D7E2DD;
     padding: 1rem;
-    border: 1px solid #d4af37;
+    border: 1px solid #6D9A8F;
     border-radius: 8px;
 }
 
 .center {
     flex: 2;
-    background: #f7e8c1;
+    background: #E6ECE8;
     padding: 1rem;
-    border: 2px solid #d4af37;
+    border: 2px solid #6D9A8F;
     border-radius: 8px;
 }
 
@@ -230,33 +210,20 @@ main {
     }
 }
 
-/* Typography page font options */
-.font-one {
-    font-family: 'Georgia', serif; /* Classical, elegant */
-}
-
-.font-two {
-    font-family: 'Arial', sans-serif; /* Modern, clean */
-}
-
-.font-three {
-    font-family: 'Courier New', monospace; /* Monospaced, typewriter */
-}
-
-/* Typography container styling */
+/* Typography */
 .typography-container section {
     margin-bottom: 3rem;
     padding: 1rem;
-    border: 2px dashed #d4af37; /* subtle gold border for clarity */
+    border: 2px dashed #6D9A8F;
     border-radius: 8px;
-    background: #fdf6e3;
+    background: #E6ECE8;
 }
 
 .typography-container section h1 {
     margin-top: 0;
     font-size: 1.5rem;
     text-align: center;
-    color: #5c3a21;
+    color: #1C2430;
 }
 
 .about-img {
@@ -265,5 +232,13 @@ main {
     display: block;
     margin: 1rem 0;
     border-radius: 10px;
-    border: 3px solid #d4af37;
+    border: 3px solid #6D9A8F;
+}
+
+.main-img {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 10px;
 }
